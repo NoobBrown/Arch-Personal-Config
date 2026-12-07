@@ -1,0 +1,49 @@
+{
+   "layer":"top",
+   "modules-left": ["hyprland/workspaces", "hyprland/submap", "hyprland/window"],
+   "modules-center": ["clock"],
+   "modules-right": ["cpu", "memory", "network", "battery"],
+   "hyprland/window": {
+       "max-length": 50
+   },
+   "battery": {
+       "format": "{capacity}%{icon}",
+       "interval": 60,
+       "format-icons": {
+           "default": [" "],
+           "charging": [" 🗲"],
+       },
+
+
+   },
+   "network": {
+       "interface": "wlp2s0",
+       "format": "{ifname}",
+       "format-wifi": "{signalStrength}% ",
+       "format-ethernet": "{ifname} ",
+       "format-disconnected": "", //An empty format will hide the module.
+       "format-disconnected": "",
+       "tooltip-format": "{ifname}",
+       "tooltip-format-wifi": "{essid}",
+       "tooltip-format-ethernet": "{ifname} ",
+       "tooltip-format-disconnected": "Disconnected",
+       "max-length": 50
+   },
+   "clock": {
+       "format": "{:%R}  ",
+       "tooltip-format": "<tt><small>{calendar}</small></tt>",
+   },
+  
+   "memory": {
+       "interval": 30,
+       "format": "{}% ",
+       "max-length": 10
+   },
+ 
+   "cpu": {
+       "interval": 10,
+       "format": "{}% ",
+       "max-length": 10
+   },
+}
+
