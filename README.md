@@ -1,2 +1,36 @@
-# Arch-Personal-Config
-Yeah not much to say here I made this a few months ago
+# Arch Personal Config
+Yeah not much to say here I made this a few months ago (in November-ish of this year, 2026). I simply really wanted to rice my own linux again after sticking with KDE for far too long on my old laptop. Now my laptop acts as a neoforge minecraft server for me and my friends ;-).
+
+## The Hardware
+It's on my old laptop. Not much else to it. I used to daily drive it but then my new school forced me to buy a macbook which somehow ran better than the integrated graphics Radeon inside an AMD CPU (dunno the exact model); They both had 16 gigs of ram, by the way. The laptop also has 1 terabyte of storage, so it's great for a server especially when pairing it with a competent CPU.
+
+## Arch over other options :D
+I'm a fan of arch for three reasons:
+1. The rice capabilities (you can literally do anything with it)
+2. No spyware or any corpo shmuck (just look at Ubuntu, it's having a literal privacy CRISIS right now)
+3. It's very light (perfect to make the most of my hardware)
+4. Bonus: I love pacman, no one can make me use apt.
+
+## How I built it
+I already have some experience installing Arch, it's quite simple once you get the hang of it (with ArchInstall of course, work SMARTER not harder). All you do is connect to the WiFi with 'iwctl' followed by 'station connect wlan0 [wifi SSID]'. That prompts you with the password input. I eventually wanted to simply try CachyOS however as I heard it has great performance optimisations. That has a simple KDE installer that is intuitive to follow. All of this was done with the help of YouTube tutorials holding my hand through the process until I got used to the arch installation process, for example.
+
+## Stuff on the Server
+I have a very minimal setup of hyprpaper, kitty, waybar, firefox, and loaf (the file manager). Configs for the first three are already on the repo (the other two don't really have any configs). I handle everything for the server on the device itself; The only reason the server works is because I use a tunneler, I still cannot for the life of me port forward. 
+
+## Hyprland for the Win
+I used hyprland because I wanted a little challenge >:), no but in all seriousness I wanted to see the tiling manager in full effect. I think it's a great DE for laptops because of the workspaces feature. It's not too beginner friendly, but once you know your way around the PRE GENERATED config file it all gets much much easier.
+
+## Issues to Learn from
+If you're already reading this, you might as well just avoid the problems I faced. This was probably configuring the initial hyprland setup, as it was annoying having to switch to and from my main laptop to the server for troubleshooting as to why firefox does not open with the assigned keybind, for example (I added one too many spaces in the hypr config).
+
+Nothing really has broken so far, but I'll update it once something inevitably does. I am sure some YouTube tutorial from 10+ years ago will save me then, as they always have.
+
+## What I learned
+Although I already had some prior knowledge with installing Arch and all, I got to familiarize myself with configuring applications directly through their config file. It's a great skill to have, especially for these sorts of environments with no native settings apps. 
+
+This whole project took around a day to finish, and a week to fully refine (though in that week I only worked on it for roughly an hour.
+
+I'm happy with my server at the moment and don't need any changes, though maybe changelogs in the repo will say otherwise later on.
+
+## Images & Evidence
+*I don't have any screenshots or evidence yet, but evidence is on the way, trust me ;)*
