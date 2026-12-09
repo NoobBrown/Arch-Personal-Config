@@ -19,7 +19,7 @@ I eventually switched to CachyOS however as I heard it has great performance opt
 All of this was done with the help of YouTube tutorials holding my hand through the process (especially during my first days of trying to install native arch)
 
 ## Stuff on the Server
-I have a very minimal setup of hyprpaper, kitty, waybar, firefox, and loaf (the file manager). Configs for the first three are already on the repo (the other two don't really have any configs). I handle everything for the server on the device itself; The only reason the server works is because I use a tunneler, I still cannot for the life of me port forward. 
+I have a very minimal setup of hyprpaper, kitty, waybar, firefox, and [loaf](https://github.com/m-uvex/loaf-fm) (the file manager). Configs for the first three are already on the repo (the other two don't really have any configs). I handle everything for the server on the device itself; The only reason the server works is because I use a tunneler, I still cannot for the life of me port forward. 
 
 For the Minecraft server I am running, I've allocated 12 out of my 16 gigs of RAM for it because it runs a beefy 170+ mods for my 7 friends on it. Most of them are create, create aeronautics, farmer's delight, etc. (the good stuff). It uses java 21 because the server is on the version 1.21.1.
 
