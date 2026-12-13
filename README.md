@@ -45,4 +45,4 @@ This whole project took around a day to finish, and a week to fully refine (thou
 I'm happy with my server at the moment and don't need any changes, though maybe changelogs in the repo will say otherwise later on.
 
 ## Images & Evidence
-![GitHub Banner][ss1]
+![ss1]
