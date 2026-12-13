@@ -51,7 +51,7 @@ local menu = "hyprlauncher"
 local browser = "firefox"
 local modrinth = browser .. "--app=https://modrinth.com"
 local codeApp = "code"
-local blackserver = browser .. "--app=https://whitescreen.im/black-screen"
+local blackserver = browser .. "--app=https://whitescreen.im/black-screen" -- old code, ignore this stuff
 
 
 ---
@@ -330,7 +330,7 @@ hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd(modrinth))
 hl.bind(mainMod .. " + C", hl.dsp.exec_cmd(codeApp))
-hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd(blackserver))
+hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd(blackserver)) -- again, ignore.
 local closeWindowBind = hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 -- closeWindowBind:set_enabled(false)
 hl.bind(mainMod .. " + O + Q", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
