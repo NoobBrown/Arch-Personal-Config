@@ -2,7 +2,7 @@
 Yeah not much to say here I made this a month ago (in November-ish of this year, 2026). I simply really wanted to rice my own linux again after sticking with KDE for far too long on my old laptop. Now my laptop acts as a neoforge minecraft server for me and my friends ;-).
 
 ## The Hardware
-It's on my old laptop. Not much else to it. I used to daily drive it but then my new school forced me to buy a macbook which runs better than than the old laptop's integrated graphics Radeon inside an AMD Ryzen 7730U 16 core CPU; They both have 16 gigs of ram, by the way. The laptop also has 1 terabyte of storage, so it's great for a server especially when pairing it with the competent CPU.
+It's on my old laptop. Not much else to it. I used to daily drive it but then my new school forced me to buy a macbook which runs better than than the old laptop and its integrated graphics Radeon inside an AMD Ryzen 7730U 16 thread CPU; They both have 16 gigs of ram, by the way. The laptop also has 1 terabyte of storage, so it's great for a server especially when pairing it with the competent CPU.
 
 ## Arch over other options :D
 I'm a fan of arch for four reasons:
