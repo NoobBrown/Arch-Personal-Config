@@ -7,7 +7,7 @@ It's on my old laptop. Not much else to it. I used to daily drive it but then my
 ## Arch over other options :D
 I'm a fan of arch for four reasons:
 1. The rice capabilities (you can literally do anything with it)
-2. No spyware, corporate data theft or long privacy statements to read through (just look at Ubuntu, it's having quite the privacy crisis at the moment)
+2. No spyware, corporate data theft or long privacy statements to read through
 3. It's very light (perfect to make the most of my hardware)
 4. I love pacman, no one can make me use apt.
 
