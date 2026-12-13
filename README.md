@@ -44,5 +44,5 @@ This whole project took around a day to finish, and a week to fully refine (thou
 
 I'm happy with my server at the moment and don't need any changes, though maybe changelogs in the repo will say otherwise later on.
 
-## Images & Evidence
+## Screenshots
 ![ss1](https://github.com/NoobBrown/Arch-Personal-Config/blob/904ea6d299c1edf13ba6e9b1cb89795866d75a40/ss1.png)
